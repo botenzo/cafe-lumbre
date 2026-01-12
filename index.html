@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Café Lumbre: café de especialidad y pan artesanal. Brunch, granos, repostería y delivery." />
+  <title>Café Lumbre | Café de especialidad & Pan artesanal</title>
+
+  <!-- Tipografías coherentes con un café artesanal: elegante + legible -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Skip link para accesibilidad -->
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Header / Navegación -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">☕</span>
+        <span class="brand-name">Café Lumbre</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Abrir/cerrar menú</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#productos">Productos</a>
+        <a href="#galeria">Galería</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn btn-primary" href="#contacto">Pedir ahora</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Hero -->
+    <section class="hero" aria-label="Presentación">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="badge">Café de especialidad · Pan artesanal · Brunch</p>
+          <h1>Tu pausa favorita, recién hecha.</h1>
+          <p class="lead">
+            En Café Lumbre cuidamos cada detalle: granos seleccionados, molienda al momento y panadería
+            de masa madre horneada a diario.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#productos">Ver productos</a>
+            <a class="btn btn-ghost" href="#servicios">Conocer servicios</a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Datos destacados">
+            <div>
+              <dt>+12</dt>
+              <dd>orígenes de café</dd>
+            </div>
+            <div>
+              <dt>Diario</dt>
+              <dd>horneado artesanal</dd>
+            </div>
+            <div>
+              <dt>30 min</dt>
+              <dd>delivery urbano</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media" aria-label="Imagen destacada del café">
+          <!-- Imágenes: usa URLs (requiere internet) o reemplaza por archivos locales (assets/hero.jpg) -->
+          <img
+            src="https://source.unsplash.com/1200x900/?coffee,latte,shop"
+            alt="Taza de café sobre una mesa de madera con ambiente cálido"
+            loading="eager"
+          />
+          <div class="hero-card" role="note" aria-label="Mensaje promocional">
+            <strong>Promo de la semana</strong>
+            <span>Capuccino + croissant</span>
+            <span class="price">$4.90</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="section" id="servicios" aria-label="Servicios">
+      <div class="container">
+        <div class="section-head">
+          <h2>Servicios pensados para tu día</h2>
+          <p>Opciones simples, ricas y consistentes: la esencia de un buen café artesanal.</p>
+        </div>
+
+        <div class="grid cards">
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <!-- Icono SVG simple -->
+              <svg viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true">
+                <path d="M7 7h10v6a5 5 0 0 1-5 5h0a5 5 0 0 1-5-5V7Z" fill="currentColor" opacity=".9"/>
+                <path d="M17 9h2a2 2 0 0 1 0 4h-2" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Café de especialidad</h3>
+            <p>Espresso, filtrados y bebidas de autor con granos de temporada y recetas calibradas.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true">
+                <path d="M4 14c4-8 12-8 16 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M6 16c3-5 9-5 12 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" opacity=".9"/>
+                <path d="M8 18c2-3 6-3 8 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" opacity=".8"/>
+              </svg>
+            </div>
+            <h3>Pan de masa madre</h3>
+            <p>Fermentación lenta, corteza crujiente y miga suave. Ideal para desayunos y brunch.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true">
+                <path d="M7 7h10l-1 12H8L7 7Z" fill="currentColor" opacity=".9"/>
+                <path d="M9 7a3 3 0 0 1 6 0" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Para llevar</h3>
+            <p>Pick-up rápido: ordena por WhatsApp y pasa directo a retirar sin esperar.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" focusable="false" aria-hidden="true">
+                <path d="M4 15h12l2-5H6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <circle cx="8" cy="18" r="2" fill="currentColor" opacity=".9"/>
+                <circle cx="16" cy="18" r="2" fill="currentColor" opacity=".9"/>
+              </svg>
+            </div>
+            <h3>Delivery urbano</h3>
+            <p>Envíos cercanos en 30 min (según zona). Café y repostería con empaque térmico.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Productos -->
+    <section class="section section-alt" id="productos" aria-label="Productos destacados">
+      <div class="container">
+        <div class="section-head">
+          <h2>Lo más pedido</h2>
+          <p>Selección corta para que elijas rápido: calidad constante y sabores que combinan.</p>
+        </div>
+
+        <div class="grid products">
+          <article class="product">
+            <img src="https://source.unsplash.com/800x600/?espresso" alt="Espresso recién servido" loading="lazy">
+            <div class="product-body">
+              <h3>Espresso clásico</h3>
+              <p>Intenso, balanceado y con crema sedosa. Disponible simple o doble.</p>
+              <div class="product-meta">
+                <span class="tag">Bestseller</span>
+                <span class="price">$2.10</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product">
+            <img src="https://source.unsplash.com/800x600/?croissant,bakery" alt="Croissant dorado" loading="lazy">
+            <div class="product-body">
+              <h3>Croissant mantequilla</h3>
+              <p>Hojaldrado, dorado y liviano. Perfecto con cappuccino.</p>
+              <div class="product-meta">
+                <span class="tag">Horneado diario</span>
+                <span class="price">$2.80</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product">
+            <img src="https://source.unsplash.com/800x600/?sourdough,bread" alt="Pan de masa madre rebanado" loading="lazy">
+            <div class="product-body">
+              <h3>Pan masa madre</h3>
+              <p>Fermentación lenta, textura aireada y sabor profundo.</p>
+              <div class="product-meta">
+                <span class="tag">Artesanal</span>
+                <span class="price">$5.50</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product">
+            <img src="https://source.unsplash.com/800x600/?coldbrew,coffee" alt="Vaso de cold brew con hielo" loading="lazy">
+            <div class="product-body">
+              <h3>Cold brew</h3>
+              <p>Extracción en frío 16 h: suave, refrescante y con notas dulces.</p>
+              <div class="product-meta">
+                <span class="tag">Frío</span>
+                <span class="price">$3.90</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contacto">Quiero hacer un pedido</a>
+          <a class="btn btn-ghost" href="#galeria">Ver ambiente</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="section" id="galeria" aria-label="Galería de imágenes">
+      <div class="container">
+        <div class="section-head">
+          <h2>Un lugar cálido para trabajar o desconectar</h2>
+          <p>Madera, luz natural y aroma a café recién molido. Así se siente Lumbre.</p>
+        </div>
+
+        <div class="gallery">
+          <img src="https://source.unsplash.com/900x700/?coffee,barista" alt="Barista preparando café" loading="lazy">
+          <img src="https://source.unsplash.com/900x700/?coffee-shop,interior" alt="Interior de cafetería con mesas" loading="lazy">
+          <img src="https://source.unsplash.com/900x700/?pastry,bakery" alt="Pastelería y panes en vitrina" loading="lazy">
+          <img src="https://source.unsplash.com/900x700/?latte-art" alt="Latte art en una taza" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="section section-alt" id="nosotros" aria-label="Sobre nosotros">
+      <div class="container about">
+        <div class="about-copy">
+          <h2>Artesanía, sin complicaciones</h2>
+          <p>
+            Somos un equipo pequeño que cree en lo simple: buen grano, buena técnica y un ambiente amable.
+            Cambiamos el menú según temporada para mantener frescura y coherencia en cada bebida.
+          </p>
+          <ul class="checklist">
+            <li>Proveedores locales y trazabilidad del café</li>
+            <li>Opciones veggie y sin lactosa</li>
+            <li>Espacio con enchufes y Wi‑Fi</li>
+          </ul>
+        </div>
+
+        <div class="about-media">
+          <img
+            src="https://source.unsplash.com/1100x900/?coffee,beans"
+            alt="Granos de café tostados"
+            loading="lazy"
+          />
+          <div class="about-badge">
+            <strong>Horario</strong>
+            <span>Lun–Sáb · 8:00–20:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto" aria-label="Contacto">
+      <div class="container">
+        <div class="section-head">
+          <h2>¿Hacemos tu pedido?</h2>
+          <p>Déjanos un mensaje y te respondemos con disponibilidad, tiempos y total.</p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="form" action="#" method="post">
+            <label>
+              Nombre
+              <input type="text" name="nombre" placeholder="Tu nombre" required>
+            </label>
+
+            <label>
+              Email
+              <input type="email" name="email" placeholder="tu@email.com" required>
+            </label>
+
+            <label>
+              ¿Qué te gustaría pedir?
+              <textarea name="mensaje" rows="5" placeholder="Ej: 2 cappuccinos + 2 croissants para las 10:30" required></textarea>
+            </label>
+
+            <button class="btn btn-primary" type="submit">Enviar</button>
+            <p class="fineprint">* Sitio ficticio para práctica. El formulario no envía datos reales.</p>
+          </form>
+
+          <aside class="contact-card" aria-label="Datos del local">
+            <h3>Visítanos</h3>
+            <p><strong>Dirección:</strong> Av. Naranja 123, Centro</p>
+            <p><strong>Tel/WhatsApp:</strong> +00 000 000 000</p>
+            <p><strong>Email:</strong> hola@cafelumbre.com</p>
+
+            <div class="map-placeholder" role="img" aria-label="Mapa de ubicación (placeholder)">
+              <div class="pin" aria-hidden="true">📍</div>
+              <p>Mapa (placeholder)</p>
+            </div>
+
+            <div class="social">
+              <a href="#" aria-label="Instagram">Instagram</a>
+              <a href="#" aria-label="TikTok">TikTok</a>
+              <a href="#" aria-label="Facebook">Facebook</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Pie de página">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Café Lumbre. Sitio ficticio para práctica.</p>
+      <p class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Menú responsive
+    const btn = document.querySelector(".nav-toggle");
+    const nav = document.querySelector("#site-nav");
+
+    btn?.addEventListener("click", () => {
+      const expanded = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", String(!expanded));
+      nav.classList.toggle("is-open");
+    });
+
+    // Año automático
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
